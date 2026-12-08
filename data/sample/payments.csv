@@ -1,0 +1,5 @@
+payment_id,order_id,payment_method,payment_status,amount,paid_at
+PAY5001,O1001,card,paid,78.50,2025-01-10T11:05:00Z
+PAY5002,O1002,wallet,paid,89.99,2025-01-11T16:30:00Z
+PAY5003,O1003,card,authorized,24.50,2025-01-12T08:45:00Z
+PAY5004,O1004,card,refunded,54.00,2025-01-12T12:15:00Z

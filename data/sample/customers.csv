@@ -1,0 +1,4 @@
+customer_id,first_name,last_name,email,created_at
+C001,Avery,Reed,avery.reed@example.invalid,2025-01-03T10:15:00Z
+C002,Jordan,Kim,jordan.kim@example.invalid,2025-01-05T14:20:00Z
+C003,Casey,Patel,casey.patel@example.invalid,2025-01-08T09:00:00Z
