@@ -1,0 +1,11 @@
+# Template only; no application code currently loads this file.
+catalog: ecommerce
+schema: lakehouse
+source:
+  format: csv
+  # Set S3_SOURCE_URI in the environment; this placeholder is not a bucket.
+  uri: ${S3_SOURCE_URI}
+layers:
+  bronze: ${BRONZE_PATH}
+  silver: ${SILVER_PATH}
+  gold: ${GOLD_PATH}

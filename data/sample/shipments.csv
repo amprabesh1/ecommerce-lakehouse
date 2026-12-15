@@ -1,0 +1,3 @@
+shipment_id,order_id,carrier,shipment_status,shipped_at,delivered_at
+S7001,O1001,ParcelCo,delivered,2025-01-10T15:00:00Z,2025-01-12T13:10:00Z
+S7002,O1002,ParcelCo,in_transit,2025-01-12T09:30:00Z,

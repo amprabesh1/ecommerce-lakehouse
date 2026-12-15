@@ -1,0 +1,5 @@
+order_id,customer_id,order_date,status,currency,order_total
+O1001,C001,2025-01-10,delivered,USD,78.50
+O1002,C002,2025-01-11,shipped,USD,89.99
+O1003,C001,2025-01-12,processing,USD,24.50
+O1004,C003,2025-01-12,cancelled,USD,54.00
